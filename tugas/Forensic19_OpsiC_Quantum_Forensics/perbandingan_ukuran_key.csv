@@ -1,0 +1,8 @@
+algoritma,oqs_name,kategori,tahan_kuantum,nist_level,public_key_raw_bytes,private_key_raw_bytes,public_key_der_bytes,private_key_der_bytes,ciphertext_or_exchange_bytes,shared_secret_bytes,total_wire_bytes,keygen_ms,encap_or_agree_ms,decap_or_decrypt_ms,total_exchange_ms
+ML-KEM-512 (Kyber512),ML-KEM-512,Post-Quantum (Lattice / Module-LWE),Ya (Aman terhadap Shor & Grover),NIST Level 1,800,1632,800,1632,768,32,1568,0.0425,0.0519,0.0607,0.1551
+ML-KEM-768 (Kyber768),ML-KEM-768,Post-Quantum (Lattice / Module-LWE),Ya (Aman terhadap Shor & Grover),NIST Level 3,1184,2400,1184,2400,1088,32,2272,0.0614,0.0687,0.0802,0.2103
+Kyber768 (Draft Round 3),Kyber768,Post-Quantum (Lattice / Module-LWE),Ya (Aman terhadap Shor & Grover),NIST Level 3,1184,2400,1184,2400,1088,32,2272,0.0722,0.092,0.1039,0.2681
+ML-KEM-1024 (Kyber1024),ML-KEM-1024,Post-Quantum (Lattice / Module-LWE),Ya (Aman terhadap Shor & Grover),NIST Level 5,1568,3168,1568,3168,1568,32,3136,0.093,0.1005,0.1177,0.3112
+RSA-2048 (OAEP-SHA256),RSA-2048,Klasik (Integer Factorization),Tidak (Rentan Shor's Algorithm),Klasik ~112-bit,256,256,294,1217,256,32,550,50.8125,0.1571,1.4462,52.4159
+ECC-256 (ECDH P-256),SECP256R1,Klasik (Elliptic Curve DLP),Tidak (Rentan Shor's Algorithm),Klasik 128-bit,65,32,91,138,65,32,130,0.0388,0.1356,0.0962,0.2706
+ECC-256 (X25519),X25519,Klasik (Montgomery Curve ECDLP),Tidak (Rentan Shor's Algorithm),Klasik ~128-bit,32,32,44,48,32,32,64,0.1836,0.1626,0.0718,0.418

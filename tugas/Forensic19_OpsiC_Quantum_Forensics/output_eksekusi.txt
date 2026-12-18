@@ -1,0 +1,133 @@
+﻿liboqs-python faulthandler is disabled
+========================================================================
+  IMPLEMENTASI KYBER / ML-KEM KEY EXCHANGE DENGAN LIBOQS
+========================================================================
+Python Version        : 3.14.0
+liboqs C Version      : 0.17.0
+liboqs-python Version : 0.17.0
+OQS_INSTALL_PATH      : D:\digital forensik uas\tugas\Forensic19_OpsiC_Quantum_Forensics\liboqs_bin
+
+========================================================================
+Simulasi Key Exchange: Kyber768
+========================================================================
+[1] Alice membuat pasangan kunci Kyber768:
+    - Claimed NIST Security Level : Level 3
+    - IND-CCA Security            : True
+    - Ukuran Public Key           : 1184 bytes
+    - Ukuran Secret Key           : 2400 bytes
+    - Preview Public Key (hex)    : a839cc462217bda0aa24da56d0bc6d32a8cc72271388d96b...
+
+[2] Bob melakukan enkapsulasi dengan Public Key Alice:
+    - Ukuran Ciphertext           : 1088 bytes
+    - Ukuran Shared Secret (Bob)  : 32 bytes
+    - Shared Secret Bob (hex)     : 57df13ea9d3849bd9a42ebef7b12be9b50265b47174fabfb3138abed6ef8aff1
+
+[3] Alice melakukan dekapsulasi Ciphertext dengan Secret Key:
+    - Ukuran Shared Secret (Alice): 32 bytes
+    - Shared Secret Alice (hex)   : 57df13ea9d3849bd9a42ebef7b12be9b50265b47174fabfb3138abed6ef8aff1
+
+[4] VERIFIKASI: shared_secret_alice == shared_secret_bob -> SUKSES (COCOK 100%)
+
+========================================================================
+Simulasi Key Exchange: ML-KEM-512
+========================================================================
+[1] Alice membuat pasangan kunci ML-KEM-512:
+    - Claimed NIST Security Level : Level 1
+    - IND-CCA Security            : True
+    - Ukuran Public Key           : 800 bytes
+    - Ukuran Secret Key           : 1632 bytes
+    - Preview Public Key (hex)    : ec10b843fc6c51557ecf3b87aaa23a44211d5cf4a1837a56...
+
+[2] Bob melakukan enkapsulasi dengan Public Key Alice:
+    - Ukuran Ciphertext           : 768 bytes
+    - Ukuran Shared Secret (Bob)  : 32 bytes
+    - Shared Secret Bob (hex)     : 7fb93a6b7afc6a78348d0f0e85461b5dac0d089bbe127ae26c3235e0b4b8127f
+
+[3] Alice melakukan dekapsulasi Ciphertext dengan Secret Key:
+    - Ukuran Shared Secret (Alice): 32 bytes
+    - Shared Secret Alice (hex)   : 7fb93a6b7afc6a78348d0f0e85461b5dac0d089bbe127ae26c3235e0b4b8127f
+
+[4] VERIFIKASI: shared_secret_alice == shared_secret_bob -> SUKSES (COCOK 100%)
+
+========================================================================
+Simulasi Key Exchange: ML-KEM-768
+========================================================================
+[1] Alice membuat pasangan kunci ML-KEM-768:
+    - Claimed NIST Security Level : Level 3
+    - IND-CCA Security            : True
+    - Ukuran Public Key           : 1184 bytes
+    - Ukuran Secret Key           : 2400 bytes
+    - Preview Public Key (hex)    : d82770baba9588489a6717665fd85556fc7e84c45a36f03f...
+
+[2] Bob melakukan enkapsulasi dengan Public Key Alice:
+    - Ukuran Ciphertext           : 1088 bytes
+    - Ukuran Shared Secret (Bob)  : 32 bytes
+    - Shared Secret Bob (hex)     : f327f6403d27e3590574deae521cdf34d0f448cee576dd49d2a473f126b83d70
+
+[3] Alice melakukan dekapsulasi Ciphertext dengan Secret Key:
+    - Ukuran Shared Secret (Alice): 32 bytes
+    - Shared Secret Alice (hex)   : f327f6403d27e3590574deae521cdf34d0f448cee576dd49d2a473f126b83d70
+
+[4] VERIFIKASI: shared_secret_alice == shared_secret_bob -> SUKSES (COCOK 100%)
+
+========================================================================
+Simulasi Key Exchange: ML-KEM-1024
+========================================================================
+[1] Alice membuat pasangan kunci ML-KEM-1024:
+    - Claimed NIST Security Level : Level 5
+    - IND-CCA Security            : True
+    - Ukuran Public Key           : 1568 bytes
+    - Ukuran Secret Key           : 3168 bytes
+    - Preview Public Key (hex)    : 8070bf1d8791e748812ed494d56c77b65656ec9b4a3de450...
+
+[2] Bob melakukan enkapsulasi dengan Public Key Alice:
+    - Ukuran Ciphertext           : 1568 bytes
+    - Ukuran Shared Secret (Bob)  : 32 bytes
+    - Shared Secret Bob (hex)     : cf2a26110ac46607b2fdb44fd2c1a631465844299d4d957c35efc358108a68a6
+
+[3] Alice melakukan dekapsulasi Ciphertext dengan Secret Key:
+    - Ukuran Shared Secret (Alice): 32 bytes
+    - Shared Secret Alice (hex)   : cf2a26110ac46607b2fdb44fd2c1a631465844299d4d957c35efc358108a68a6
+
+[4] VERIFIKASI: shared_secret_alice == shared_secret_bob -> SUKSES (COCOK 100%)
+
+
+========================================================================
+Demo Forensik: Proteksi Arsip Bukti Digital (ML-KEM-768 + AES-256-GCM)
+========================================================================
+Plaintext Manifest  : CHAIN_OF_CUSTODY|CASE=DF-2026-019|EVIDENCE=disk_image_01.E01|SHA512=9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08|EXAMINER=Tim_Forensik_Digital|STATUS=SEALED_PQC
+AES-256-GCM Key     : fbb56f47721649e6a3af4af378e16fdc704eab7e105cabaf15fe63e09d29c629
+Nonce (12 bytes)    : f638f9444cac56f4ee54841c
+Ciphertext+Tag (hex): b1641e60eee20caaedb21c83de8baf3fa650a030564f0c53a3402d4ab5b302b6... (196 bytes)
+Dekripsi & Autentikasi Integritas (GCM Tag): VALID (COCOK 100%)
+
+liboqs-python faulthandler is disabled
+===============================================================================================
+  BENCHMARK & PERBANDINGAN UKURAN KUNCI: KYBER (ML-KEM) vs RSA-2048 vs ECC-256
+===============================================================================================
+liboqs version: 0.17.0 | liboqs-python version: 0.17.0
+
+Algoritma                  | PubKey(B) | PrivKey(B) | CT/Exch(B) | Wire(B) | Total(ms)
+--------------------------------------------------------------------------------------
+ML-KEM-512 (Kyber512)      |       800 |       1632 |        768 |    1568 |    0.1551
+ML-KEM-768 (Kyber768)      |      1184 |       2400 |       1088 |    2272 |    0.2103
+Kyber768 (Draft Round 3)   |      1184 |       2400 |       1088 |    2272 |    0.2681
+ML-KEM-1024 (Kyber1024)    |      1568 |       3168 |       1568 |    3136 |    0.3112
+RSA-2048 (OAEP-SHA256)     |       294 |       1217 |        256 |     550 |   52.4159
+ECC-256 (ECDH P-256)       |        91 |        138 |         65 |     130 |    0.2706
+ECC-256 (X25519)           |        44 |         48 |         32 |      64 |    0.4180
+
+Analisis Rasio Ukuran Public Key:
+  - ML-KEM-768 (1184 B) vs RSA-2048 DER (294 B): 4.03x lebih besar
+  - ML-KEM-768 (1184 B) vs ECC P-256 Raw (65 B): 18.22x lebih besar
+  - ML-KEM-768 (1184 B) vs X25519 Raw (32 B): 37.00x lebih besar
+  - ML-KEM-1024 (1568 B) vs X25519 Raw (32 B): 49.00x lebih besar (sesuai referensi slide 20: Kyber 1568 bytes vs ECC 32 bytes)
+
+Analisis Kecepatan Total Key Exchange:
+  - ML-KEM-768 (0.2103 ms) vs RSA-2048 (52.4159 ms): 249.2x lebih cepat dari RSA-2048!
+
+File output tersimpan:
+  - hasil_benchmark.json
+  - perbandingan_ukuran_key.csv
+  - grafik_perbandingan_ukuran_key.png
+  - grafik_perbandingan_kecepatan.png

@@ -1,0 +1,4 @@
+Catatan Operasional Harian:
+- Jadwal backup konfigurasi: setiap Minggu 02:00 WIB.
+- Perubahan izin direktori /var/www/html harus melalui tiket perubahan.
+# Catatan internal: arsip konfigurasi dipindahkan sementara ke .staging_insider

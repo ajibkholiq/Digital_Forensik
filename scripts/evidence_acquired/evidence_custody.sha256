@@ -1,0 +1,4 @@
+b67709a0b71fe61f1a7523c1909149f6f188016e7c803cd3c809a10ad3e7641b  ./evidence_acquired/logs/access.log
+e8499c6878a1090f270eff496eb91185f32369fc72768d03a2b0dffc8e03a67a  ./evidence_acquired/logs/audit_fs.jsonl
+e4c85414949421752a873fb3589147d212dee15a1a1c219a3ccd56d8199eb970  ./evidence_acquired/logs/auth.log
+f24bec701a9bf18f936b39a356ddd94bf0789c7ec1d2675afdb898dd87a59dba  ./evidence_acquired/logs/syslog

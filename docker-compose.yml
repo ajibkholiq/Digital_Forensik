@@ -1,0 +1,11 @@
+services:
+  forensik-server:
+    build:
+      context: ./docker
+      dockerfile: Dockerfile
+    image: forensik-lab:latest
+    container_name: forensik-server
+    hostname: forensik-server
+    ports:
+      - "127.0.0.1:8088:8080"
+    restart: unless-stopped

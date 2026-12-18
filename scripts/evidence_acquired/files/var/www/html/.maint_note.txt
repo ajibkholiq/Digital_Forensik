@@ -1,0 +1,4 @@
+# Temporary maintenance diagnostics note
+node_id=srv-portal-01
+ref_addr=203.0.113.45
+sync_token=9f4a2c18e7b0

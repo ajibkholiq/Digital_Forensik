@@ -1,0 +1,3 @@
+#!/bin/sh
+# Jadwal: */15 * * * * websvc /etc/app/.cron_sync_job --dry-run
+logger -t cron-sync "heartbeat ok"

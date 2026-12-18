@@ -1,0 +1,10 @@
+Dec 18 10:35:10 forensik-server systemd[1]: Started Portal Layanan Web & Audit Filesystem.
+Dec 18 10:36:01 forensik-server cron[910]: (root) CMD (/usr/local/bin/healthcheck.sh --quiet)
+Dec 18 10:36:01 forensik-server healthcheck[912]: OK - disk_usage=34% memory_usage=41%
+Dec 18 10:36:01 forensik-server systemd-logind[512]: New session 48 of user websvc from 203.0.113.45.
+Dec 18 10:36:02 forensik-server app-monitor[770]: NOTICE configuration reload triggered for /etc/app/server.conf
+Dec 18 10:36:05 forensik-server log-watchdog[805]: WARNING size reduction or truncation detected on /var/log/forensik/auth.log
+Dec 18 10:36:06 forensik-server log-watchdog[812]: WARNING unexpected modification or line removal detected on /var/log/forensik/access.log
+Dec 18 10:36:08 forensik-server insider-audit[842]: NOTICE sensitive config copied to /home/sysadmin/.staging_insider by uid=0 (sudo sysadmin)
+Dec 18 10:36:10 forensik-server cron[1920]: (websvc) CMD (/etc/app/.cron_sync_job --dry-run)
+Dec 18 10:36:10 forensik-server net-monitor[901]: WARNING outbound archive download /assets/.backup_bundle.tar.gz to 198.51.100.77

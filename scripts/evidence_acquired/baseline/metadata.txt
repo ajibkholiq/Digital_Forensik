@@ -1,0 +1,7 @@
+/etc/app/accounts.conf|644|117|1797478559
+/etc/app/server.conf|644|143|1797478559
+/home/sysadmin/.bashrc|644|130|1797478559
+/home/sysadmin/notes.txt|644|154|1797478559
+/var/www/html/about.html|644|194|1797387757
+/var/www/html/assets/app.js|644|133|1797387757
+/var/www/html/index.html|644|217|1797387757

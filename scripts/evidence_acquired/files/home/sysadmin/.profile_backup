@@ -1,0 +1,3 @@
+# Local environment backup
+export HISTCONTROL=ignoreboth
+export PATH="$PATH:/var/tmp/.bin"

@@ -1,0 +1,11 @@
+5c351349a9201368a4a7d01e6cc1e13088895c09d424a7e8e0204b9ea2e3fdfd  liboqs-0.17.0-linux-x86_64.tar.gz
+1b626d5e64919f76dadcf3b219ab5d893bd3d697cc1231de34b81f43edfa105e  liboqs-0.17.0-android-x86_64.tar.gz
+c15b45c9a1fff66ed3e23c2fe3a868af1b0196bc3ad3f5f3104402d3aa605176  liboqs-0.17.0-android-armeabi-v7a.tar.gz
+4993721128c007a131d4733f079238b68dfc9bd38ca04bc5286938a1a9b9de16  liboqs-0.17.0-android-x86.tar.gz
+9e33d635a3d0ddbf75b307c6624ee4e25a28e1bfb0f8b83fe4829c851b40accb  liboqs-0.17.0-macos-x86_64.tar.gz
+4dea47580c5fbe6c5237bfaeac07ec10b241d88e6863241bb622cb5e9ad27e62  liboqs-0.17.0-macos-arm64.tar.gz
+fd0d2c1aba32f7e989362dded54860ff5463e72944057e4da9ed8d17d8f5ddcc  liboqs-0.17.0-android-arm64-v8a.tar.gz
+6b9def39e3aaf6293b76f28ace52d5fab9bda6a1a89221ab33617502d7d0fe26  liboqs-0.17.0-linux-aarch64.tar.gz
+0c0465131a2d811dafc4be2a1751f3de32d4fa76e1b9453d049b971048bd68f0  liboqs-0.17.0-windows-x64.zip
+b4d40cc9c0925c5a63268f1020ac92bb41bf126072d2e7117d2226b16689c8a1  liboqs-0.17.0-ios.xcframework.zip
+bfe78e73d342207e9d73d91c40e836d5107f4b0d5455e7557b2d738e3cd4dd86  liboqs-0.17.0-all-platforms.tar.gz
